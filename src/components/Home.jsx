@@ -28,11 +28,12 @@ function Home() {
             <div className="whatever-i-want">
                 <h1>This is the section where I can put whatever I want and talk about whatever I want. Awesome right? I know.</h1>
                 <p>
-                    Yo still working on the financial manager this not getting done this month but I am putting in work daily.
+                    What's up I'm back from a small break and am putting in significant work into the financial manager, so far we have 2 panels created one for banks and one for accounts.
+                    I will be making some interaction changes for the two but for now they look pretty sweet, also plan to change up how the react grid works to be more dynamic.
                     You can find the github page <a href="https://github.com/GabrielAlme/SomeFinancialManagementApp" target="_blank">here</a> if you're interested.
                 </p>
                 <p>
-                    If you haven't played Dark Souls 1 remastered I highly recommend the vibe is off the charts, just went into some tree and there was two invisible walls this game peak
+                    If you haven't played Dark Souls 1 remastered I highly recommend the vibe is off the charts, I'm at gwyn now prob gonna still take some time then imma go in and whoop his ass and play the game agian with int.
                 </p>
             </div>
         </div>

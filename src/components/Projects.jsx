@@ -7,6 +7,13 @@ function Projects() {
             <div >
                 <ul className="projects-list">
                     <li><p className="highlight">
+                        <a href="https://window-shop.gabedoeswebsites.dev" target="_blank">
+                        Modular Storefront</a>
+                        &nbsp;- This is a project I recently pitched and produced with a small group for my capstone class at University of Wisconsin Stout.
+                         It allows a user to create a storefront by using a set of resizeable panels. It's very primative but I think it is still pretty neat.</p>
+                    </li>
+                    
+                    <li><p>
                         <a href="https://github.com/GabrielAlme/SomeFinancialManagementApp" target="_blank">
                         Some Financial Management App</a>
                         &nbsp;- This is the finanacial manager that I am currently working on, it is easily my biggest solo project so far please take a look!</p>

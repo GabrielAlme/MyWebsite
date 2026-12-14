@@ -30,8 +30,8 @@ function Home() {
                 <p>
                     Yo I have not updated this site in a while. Despite this I have been working on new projects! I got the blessing of my pitch being voted for in my
                     final capstone course and got to partially build out my vison of a storefront builder. If you are interested in this at all you can find it 
-                    <a href="https://window-shop.gabedoeswebsites.dev" target="_blank">here</a>. I had a group of 3 other students to work with and if you would
-                    like to see what work was done by who you can find my repo <a href="https://window-shop.gabedoeswebsites.dev" target="_blank">here</a> on github.
+                    <a href="https://window-shop.gabedoeswebsites.dev" target="_blank"> here</a>. I had a group of 3 other students to work with and if you would
+                    like to see what work was done by who you can find my repo <a href="https://window-shop.gabedoeswebsites.dev" target="_blank"> here</a> on github.
                 </p>
                 <p>
                    
